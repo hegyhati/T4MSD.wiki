@@ -27,7 +27,7 @@ Weekly things;
    <td> 2 </td> <td> [[Git help]] </td>
    <td> 
     <ol>
-     <li>Do everything in the right first</li>
+     <li>Do everything there first  → </li>
      <li>Create an issue for performing checks, whether the DIRNAME exists or not, and give an error message if not.</li>
      <li>Create a similar issue for checking if the command is valid</li>
      <li>Create a similar issue to check if we want to navigate to the parent of the root directory</li>
