@@ -1,10 +1,10 @@
-## Lecture notes
+# Lecture notes
 
 [Git Basics](https://workflowy.com/s/git-alapok/inBKmeAFUUMg3ntw)
 
-## Git commands
+# Git commands
 
-### Repository management
+## Repository management
 
 `git init` creates repository
 
@@ -30,7 +30,7 @@
 
 `git stash pop` reloads changes most recently saved to stash
 
-### Verifying changes to be committed
+## Verifying changes to be committed
 
 `git status` shows changed files in working tree, and their states: untracked/unstaged/staged
 
@@ -38,7 +38,7 @@
 
 `git difftool` is the same as `git diff` but uses an external tool
 
-### Interacting with the past
+## Interacting with the past
 
 `git log` shows commit history, use `--pretty=oneline` for condensed format
 
