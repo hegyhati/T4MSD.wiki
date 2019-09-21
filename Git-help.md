@@ -14,7 +14,7 @@
 
 `git clone <url>` clones existing remote repository to local machine
 
-### Saving and syncing changes
+## Saving and syncing changes
 
 `git add <file>` stages file
 
