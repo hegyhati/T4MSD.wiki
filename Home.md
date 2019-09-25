@@ -44,5 +44,26 @@ Weekly things;
     </ol>
    </td>
   </tr>
+  <tr>
+   <td> 2 </td> <td> [[CircleCI]] </td>
+   <td> 
+    <ol>
+     <li>Do everything there first  → </li>
+     <li>Extend the terminal capabilities with the `rm DIRNAME` and `rm -rf DIRNAME` commands, which provide error messages if the directory does not exist, or is not empty in the former case.</li>
+    </ol>
+   </td>
+   <td>
+    <ol>
+     <li>Register to CircleCI and connect it to your Github repository</li>
+     <li>Create a basic config file, where:
+      <ul>
+       <li>A job builds the software, and artifacts the binary.</li>
+       <li>One, or several other jobs run some basic input/output tests with diff</li>
+       <li>You may do the above on different platforms, different optimization levels, etc.</li>
+      </ul>
+     </li>
+    </ol>
+   </td>
+  </tr>
  </tbody>
 <table>
