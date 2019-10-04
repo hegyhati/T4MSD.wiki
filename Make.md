@@ -22,6 +22,10 @@ target: dependencies
 \<TAB\> command
 
 ### Variables in Makefile
+<pre>
+alma
+    körte
+</pre>
 `OBJS=main.o second.o`<br/>
 `CXXFLAGS = -g`<br/>
 
