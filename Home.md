@@ -45,7 +45,7 @@ Weekly things;
    </td>
   </tr>
   <tr>
-   <td> 2 </td> <td> [[CircleCI]] </td>
+   <td> 3 </td> <td> [[CircleCI]] </td>
    <td> 
     <ol>
      <li>Do everything there first  → </li>
@@ -62,6 +62,21 @@ Weekly things;
        <li>You may do the above on different platforms, different optimization levels, etc.</li>
       </ul>
      </li>
+    </ol>
+   </td>
+  </tr>
+  <tr>
+   <td> 4 </td> <td> [[*make]] </td>
+   <td> 
+    <ol>
+     <li>Extend the terminal capabilities with a `touch FILENAME` command, that creates an empty file in the current directory. There is no purpose or content of these files yet, they only show up in the ls commands, and directories with the same name are not allowed.</li>
+    </ol>
+   </td>
+   <td>
+    <ol>
+     <li>Create a Makefile for the project</li>
+     <li>Modify the build CI step to use the Makefile</li>
+     <li>Maintain the makefile in all future extensions</li>
     </ol>
    </td>
   </tr>
