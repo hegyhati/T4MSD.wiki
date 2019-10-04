@@ -87,3 +87,4 @@ unix {
 [QMake: Getting Started](https://doc.qt.io/qt-5/qmake-tutorial.html) <br/>
 [QMake: Creating Project Files](https://doc.qt.io/qt-5/qmake-project-files.html) <br/>
 [QMake Test Functions](https://doc.qt.io/qt-5/qmake-test-function-reference.html)
+[CMake Tutorial](https://cmake.org/cmake-tutorial/)
