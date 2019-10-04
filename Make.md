@@ -23,7 +23,7 @@ Format:
 <pre>
 target: dependencies
 
-<TAB> command
+ TAB command
 </pre>
 
 ### Variables in Makefile
@@ -42,4 +42,16 @@ second.o: second.cpp
 	
 clean:
 	rm -f *.o 
+</pre>
+Usage: `make` : builds first target (now: all)<br/>
+`make clean` : executes the `clean` target
+
+## Minimal qmake project file
+<pre>
+TARGET = bin
+
+SOURCES += main.cpp
+SOURCES += second.cpp
+
+HEADERS += foo.h
 </pre>
