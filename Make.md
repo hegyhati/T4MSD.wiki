@@ -7,10 +7,17 @@
 
 ## Simple Makefile
 `all: main.o second.o`
+
 	`g++ -o bin main.o second.o`
 
 `main.o: main.cpp`
+
 	`g++ -c main.cpp`
 	
 `second.o: second.o`
+
 	`g++ -c second.cpp`
+Format:
+
+target: dependencies
+<TAB> command
