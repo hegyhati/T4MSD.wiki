@@ -86,5 +86,5 @@ unix {
 [An Introduction to Makefiles](https://www.gnu.org/software/make/manual/html_node/Introduction.html#Introduction) <br/>
 [QMake: Getting Started](https://doc.qt.io/qt-5/qmake-tutorial.html) <br/>
 [QMake: Creating Project Files](https://doc.qt.io/qt-5/qmake-project-files.html) <br/>
-[QMake Test Functions](https://doc.qt.io/qt-5/qmake-test-function-reference.html)
+[QMake Test Functions](https://doc.qt.io/qt-5/qmake-test-function-reference.html) <br/>
 [CMake Tutorial](https://cmake.org/cmake-tutorial/)
