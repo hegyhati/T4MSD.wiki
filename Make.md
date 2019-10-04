@@ -6,37 +6,40 @@
 `g++ -o bin main.o second.o` link main.o and second.o
 
 ## Simple Makefile
-`all: main.o second.o<br/>
-         g++ -o bin main.o second.o
+<pre>
+all: main.o second.o
+	g++ -o bin main.o second.o
 
-main.o: main.cpp<br/>
-         g++ -c main.cpp`
+main.o: main.cpp
+	g++ -c main.cpp
 	
-`second.o: second.o`
-
-`         g++ -c second.cpp`
+second.o: second.cpp
+	g++ -c second.cpp
+	
+clean:
+	rm -f *.o 
+</pre>
 Format:
-
+<pre>
 target: dependencies
 
-\<TAB\> command
+<TAB> command
+</pre>
 
 ### Variables in Makefile
 <pre>
-alma
-    körte
+OBJS=main.o second.o
+CXXFLAGS = -g
+
+all: $(OBJS)
+	g++ -o demo $(OBJS)
+
+main.o: main.cpp
+	g++ -c main.cpp $(CXXFLAGS)
+	
+second.o: second.cpp
+	g++ -c second.cpp $(CXXFLAGS)
+	
+clean:
+	rm -f *.o 
 </pre>
-`OBJS=main.o second.o`<br/>
-`CXXFLAGS = -g`<br/>
-
-`all: $(OBJS)`<br/>
-`         g++ -o demo $(OBJS)`<br/>
-
-`main.o: main.cpp`<br/>
-`         g++ -c main.cpp $(CXXFLAGS)`<br/>
-	
-`second.o: second.cpp`<br/>
-`         g++ -c second.cpp $(CXXFLAGS)`<br/>
-	
-`clean:`<br/>
-`         rm -f *.o `<br/>
