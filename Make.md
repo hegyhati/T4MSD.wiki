@@ -22,17 +22,17 @@ target: dependencies
 \<TAB\> command
 
 ### Variables in Makefile
-`OBJS=main.o second.o`
-`CXXFLAGS = -g`
+`OBJS=main.o second.o`<br/>
+`CXXFLAGS = -g`<br/>
 
-`all: $(OBJS)`
-`         g++ -o demo $(OBJS)`
+`all: $(OBJS)`<br/>
+`         g++ -o demo $(OBJS)`<br/>
 
-`main.o: main.cpp`
-`         g++ -c main.cpp $(CXXFLAGS)`
+`main.o: main.cpp`<br/>
+`         g++ -c main.cpp $(CXXFLAGS)`<br/>
 	
-`second.o: second.cpp`
-`         g++ -c second.cpp $(CXXFLAGS)`
+`second.o: second.cpp`<br/>
+`         g++ -c second.cpp $(CXXFLAGS)`<br/>
 	
-`clean:`
-`         rm -f *.o `
+`clean:`<br/>
+`         rm -f *.o `<br/>
