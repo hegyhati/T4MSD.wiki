@@ -66,7 +66,7 @@ Weekly things;
    </td>
   </tr>
   <tr>
-   <td> 4 </td> <td> [[*make]] </td>
+   <td> 4 </td> <td> [[Make]] </td>
    <td> 
     <ol>
      <li>Extend the terminal capabilities with a <code>touch FILENAME</code> command, that creates an empty file in the current directory. There is no purpose or content of these files yet, they only show up in the ls commands, and directories with the same name are not allowed.</li>
