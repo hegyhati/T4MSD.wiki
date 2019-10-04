@@ -47,6 +47,7 @@ Usage: `make` : builds first target (now: all)<br/>
 `make clean` : executes the `clean` target
 
 ## Minimal qmake project file
+demo.pro:
 <pre>
 TARGET = bin
 
@@ -54,4 +55,29 @@ SOURCES += main.cpp
 SOURCES += second.cpp
 
 HEADERS += foo.h
+</pre>
+usage: `qmake demo.pro` : Generates `Makefile`
+
+## Advanced qmake project file
+<pre>
+TARGET = bin
+
+SOURCES += main.cpp
+SOURCES += second.cpp
+
+HEADERS += foo.h
+
+CONFIG += debug
+
+QMAKE_CXXFLAGS += -O2
+
+LIBS = -lm
+
+win32 {
+	message("Hello windows")
+}
+
+unix {
+	message("Hello unix")
+}
 </pre>
