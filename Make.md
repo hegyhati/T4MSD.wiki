@@ -8,18 +8,33 @@
 ## Simple Makefile
 `all: main.o second.o`
 
-	`g++ -o bin main.o second.o`
+`         g++ -o bin main.o second.o`
 
 `main.o: main.cpp`
 
-	`g++ -c main.cpp`
+`         g++ -c main.cpp`
 	
 `second.o: second.o`
 
-	`g++ -c second.cpp`
+`         g++ -c second.cpp`
 Format:
 
 target: dependencies
 
 \<TAB\> command
-fsfdsfds
+
+### Variables in Makefile
+`OBJS=main.o second.o`
+`CXXFLAGS = -g`
+
+`all: $(OBJS)`
+`         g++ -o demo $(OBJS)`
+
+`main.o: main.cpp`
+`         g++ -c main.cpp $(CXXFLAGS)`
+	
+`second.o: second.cpp`
+`         g++ -c second.cpp $(CXXFLAGS)`
+	
+`clean:`
+`         rm -f *.o `
