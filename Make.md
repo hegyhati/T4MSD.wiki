@@ -19,7 +19,7 @@
 	`g++ -c second.cpp`
 Format:
 
-> target: dependencies
+target: dependencies
 
-> <TAB> command
-> fsfdsfds
+\<TAB\> command
+fsfdsfds
