@@ -24,7 +24,7 @@ Weekly things;
    <td> Forming groups of 3 </td>
   </tr>
   <tr>
-   <td> 2 </td> <td> [[Git help]] </td>
+   <td> 2 </td> <td> [[Git help]] Basics </td>
    <td> 
     <ol>
      <li>Do everything there first  → </li>
@@ -78,6 +78,13 @@ Weekly things;
      <li>Modify the build CI step to use the Makefile</li>
      <li>Maintain the makefile in all future extensions</li>
     </ol>
+   </td>
+  </tr>
+  <tr>
+   <td> 5 </td> <td> [[Git help]] Advanced </td>
+   <td>
+   </td>
+   <td>
    </td>
   </tr>
  </tbody>
