@@ -1,6 +1,7 @@
 # Lecture notes (HU)
 
 [Git Basics](https://dynalist.io/d/AXVBfxsmNX5TcJLlKvoYpqsl)
+
 [Advanced Git](https://dynalist.io/d/K5sHSIbVNsS26fMuDzjnFK6m)
 
 # Git commands
