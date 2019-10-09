@@ -1,6 +1,7 @@
-# Lecture notes
+# Lecture notes (HU)
 
-[Git Basics](https://workflowy.com/s/git-alapok/inBKmeAFUUMg3ntw)
+[Git Basics](https://dynalist.io/d/AXVBfxsmNX5TcJLlKvoYpqsl)
+[Advanced Git](https://dynalist.io/d/K5sHSIbVNsS26fMuDzjnFK6m)
 
 # Git commands
 
@@ -18,17 +19,15 @@
 
 `git add <file>` stages file
 
-`git commit -m <message>` commits staged changes
+`git commit -m <message>` commits staged changes, use `--amend` to combine with last commit
 
 `git --global user.name "John Smith"` and `git config --global user.email <email>` to set author information
 
-`git push` uploads local commits to the remote repository
+`git push` uploads local commits to the remote repository (from active branch)
 
-`git pull` downloads remote commits to local repository (creates a merge commit if local commits are present`
+`git pull` downloads remote commits to local repository (and merges to active branch, use `--rebase` to rebase instead of merge)
 
-`git stash` saves uncommitted changes for later
-
-`git stash pop` reloads changes most recently saved to stash
+`git fetch` only downloads remote branches without altering the local branches
 
 ## Verifying changes to be committed
 
@@ -38,6 +37,26 @@
 
 `git difftool` is the same as `git diff` but uses an external tool
 
+`git stash` saves uncommitted changes for later
+
+`git stash pop` reloads changes most recently saved to stash
+
+## Managing branches
+
+`git branch` lists branches
+
+`git branch <new-branch>` creates a new branch pointing to `HEAD` (currently loaded commit)
+
+`git branch -d <branch>` deletes branch, use `-D` to force a delete even if it results in lost commits
+
+`git checkout <branch>` switches active branch to given branch, and loads the referenced state to working directory
+
+`git checkout -b <new-branch>` creates a new branch and switches active branch to it
+
+`git merge <branch>` merges given branch to the active branch (only updates active branch)
+
+`git rebase <branch>` copies commits from the active branch to the given branch
+
 ## Interacting with the past
 
 `git log` shows commit history, use `--pretty=oneline` for condensed format
@@ -46,10 +65,10 @@
 
 `git checkout <commit>` loads file contents at given commit to working directory (no uncommitted changes can be present)
 
-`git checkout HEAD` returns to latest commit
-
 `git revert <commit>` creates a commit that contains the inverse of the changes introduced by the given commit
 
 `git reset <filename>` unstages file
 
 `git reset --hard <filename>` discards changes made to a file since the last commit
+
+`git cherry-pick <commit1> <commit2> <...>` copies given commits to the active branch
