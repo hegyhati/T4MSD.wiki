@@ -82,9 +82,19 @@ Weekly things;
   </tr>
   <tr>
    <td> 5 </td> <td> [[Git help]] Advanced </td>
-   <td>
+   <td> Extend the features of the software with the following. Make a separate branch for all of them.
+    <ol>
+     <li>All of the commands should work with relative and absolute paths as well. E.g., <code>cd ../whatever/foobar/</code> should work. There are new type of errors, provide appropriate error messages.</li>
+     <li>The application should expect a filename as the first command line argument. This file should be a persisted version of this virtual filesystem. Upon starting the application, it should load the contents from the file, and also update it when finishing the console with the <code>exit</code> command. The application should handle bad filenames, corrupted files, and provide meaningful feedbacks. The file format is free to choose, but JSON, XML, etc. is preferred.</li>
+     <li>Create an <code>echo "string" > filename</code> command, that should work as echo does, i.e., it should create/overwrite the file with <code>filename</code> and put the content <code>string</code> in it. These files should of course appear in <code>ls</code> commands for example. Also, creating a directory with the same name as a file should not be possible, also you can not <code>cd</code> into a file. These scenarios should be handled correctly with a meaningful error message.</li>
+    </ol>
    </td>
    <td>
+    <ol>
+     <li>master branch is protected, each new feature must be developed on a separate branch</li>
+     <li>if a feature is ready,create the pull request, and assign <code>hegyhati</code> as assignee</li>
+     <li>if there are things missing from previous week, the first branch should be dedicated to that</li>
+    </ol>
    </td>
   </tr>
  </tbody>
