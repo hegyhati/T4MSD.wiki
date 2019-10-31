@@ -66,10 +66,12 @@
 
 `git checkout <commit>` loads file contents at given commit to working directory (no uncommitted changes can be present)
 
+`git checkout <filename>` undoes uncommitted changes of a file
+
 `git revert <commit>` creates a commit that contains the inverse of the changes introduced by the given commit
 
 `git reset <filename>` unstages file
 
-`git reset --hard <filename>` discards changes made to a file since the last commit
+`git reset --hard <commit>` resets history to given commit
 
 `git cherry-pick <commit1> <commit2> <...>` copies given commits to the active branch
