@@ -97,5 +97,11 @@ Weekly things;
     </ol>
    </td>
   </tr>
+  <tr>
+    <td>6</td>
+    <td>[[Googletest]]</td>
+    <td></td>
+    <td></td>
+  </tr>
  </tbody>
 <table>
