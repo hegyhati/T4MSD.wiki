@@ -100,8 +100,8 @@ Weekly things;
   <tr>
     <td>6</td>
     <td>[[Googletest]]</td>
-    <td></td>
-    <td></td>
+    <td>Implement an `mv` command, that receives two parameters. The first is a relative/absolute path to a file/directory. If the second argument is a path to an existing directory, move the file/directory of the first argument into the directory of the second argument. If the second is a non-existing node, but its parent is, then move the file/dir to that parent and rename it with that new name.</td>
+    <td>Make 10 unit tests, and run them in CI.</td>
   </tr>
  </tbody>
 <table>
