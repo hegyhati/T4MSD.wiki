@@ -1,0 +1,7 @@
+ - [Doxygen website](http://www.doxygen.nl/)
+   - [Getting started](http://www.doxygen.nl/manual/starting.html)
+   - [Documenting the code](http://www.doxygen.nl/manual/docblocks.html)
+   - [Special commands](http://www.doxygen.nl/manual/commands.html)
+ - [GitHub Pages](https://pages.github.com/)
+   - [Deploy documentation to gh-pages](https://circleci.com/blog/deploying-documentation-to-github-pages-with-continuous-integration/)
+   - [Another option with an orb](https://circleci.com/orbs/registry/orb/sugarshin/gh-pages)
