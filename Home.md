@@ -103,5 +103,18 @@ Weekly things;
     <td>Implement an `mv` command, that receives two parameters. The first is a relative/absolute path to a file/directory. If the second argument is a path to an existing directory, move the file/directory of the first argument into the directory of the second argument. If the second is a non-existing node, but its parent is, then move the file/dir to that parent and rename it with that new name.</td>
     <td>Make 10 unit tests, and run them in CI.</td>
   </tr>
+  <tr>
+    <td>6</td>
+    <td>[[Doxygen]]</td>
+    <td>-</td>
+    <td>
+      <ol>
+        <li>Extend the code (preferably headers) with Doxygen documentation for classes, functions, member data, etc. </li>
+        <li>Configure your Doxygen file to your liking</li>
+        <li>Generate the documentation in a CI job</li>
+        <li>In the same job, publish the documentation. (Basic solution: artifact the pdf documentation, advanced: deploy the html version to GitHub Pages or any other freely hosted place.</li>
+      </ol>
+    </td>
+  </tr>
  </tbody>
 <table>
