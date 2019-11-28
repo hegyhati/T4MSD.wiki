@@ -116,5 +116,17 @@ Weekly things;
       </ol>
     </td>
   </tr>
+  <tr>
+    <td>6</td>
+    <td>[[Code Analysis]]</td>
+    <td>Resolve any errors detected by the code analysis tools.</td>
+    <td>
+      <ol>
+        <li>Add cppcheck analysis to the CI process. Any warnings and errors should fail the test.</li>
+        <li>Add a memory profiling test to CI, e.g. AddressSanitizer or Valgrind. Make sure there are no memory issues.</li>
+        <li>Optionally: Use Callgrind to find bottlenecks and improve performance. Create a short report of the process.</li>
+      </ol>
+    </td>
+  </tr>
  </tbody>
 <table>
