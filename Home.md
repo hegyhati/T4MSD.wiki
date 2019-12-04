@@ -128,5 +128,23 @@ Weekly things;
       </ol>
     </td>
   </tr>
+  <tr>
+    <td>6</td>
+    <td>[[Docker]]</td>
+    <td>-</td>
+    <td>
+      <ol>
+        <li>Create separate Dockerfiles / docker images for:
+         <ol>
+          <li>Building the project</li>
+          <li>Performing tests on the project (unit/io/memcheck/...)</li>
+          <li>Generating and deploying the documentation.</li>
+         </ol>
+        </li>
+        <li>Register to Dockerhub, and push the images there.</li>
+        <li>Configure Circle CI to use these images in the workflow</li>
+      </ol>
+    </td>
+  </tr>
  </tbody>
 <table>
